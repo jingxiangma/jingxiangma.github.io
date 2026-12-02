@@ -13,7 +13,7 @@ Email address: ma.3149@osu.edu
 ---
 
 ## Research
-I'm interested in topics lying in the intersection of algebraic geometry and mathematical physics. 
+I'm interested in topics lying at the intersection of algebraic geometry and mathematical physics. 
 
 My PhD project is about mirror symmetry and Gromov Witten invariants under birational transformations, and I use tools from Gromov Witten theory, Frobenius manifolds, hypergeometric functions, representation theory, etc. The examples that I've been working on are ADE singularities and their minimal resolutions. You can find my PhD thesis [here](https://etheses.whiterose.ac.uk/id/eprint/39150/).
 
