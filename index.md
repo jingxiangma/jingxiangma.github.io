@@ -2,7 +2,7 @@
 
 Welcome to my webpage! 
 
-Since September 2026, I am a postdoc at the [Ohio State University](https://math.osu.edu) working with [Hsian-Hua Tseng](https://math.osu.edu/people/tseng.109).
+Since September 2026, I have been a postdoc at the [Ohio State University](https://math.osu.edu) working with [Hsian-Hua Tseng](https://math.osu.edu/people/tseng.109).
 
 I did my PhD in the [AGMP group at the University of Sheffield](https://agmp.sites.sheffield.ac.uk/) between October 2022 and July 2026. My supervisor is [Andrea Brini](https://andrea-brini.sites.sheffield.ac.uk/).
 
@@ -44,6 +44,8 @@ In spring 2026, I gave a talk about quiver DT invariants in a seminar on Donalds
 
 ## Research talks
 
+Algebraic Geometry Seminar, Ohio State University, 10 Nov. 2026
+
 Mathematics Seminar Series, Great Bay University, 1 Sept. 2026 ([slides](pdfs/talk/mirror_symmetry_talk.pdf) from this talk)
 
 Mathematical Physics Seminar, Wuhan University, 12 June 2026
@@ -74,4 +76,4 @@ Check my [GitHub page](https://github.com/jingxiangma) if you are interested.
 
 
 
-_Last updated: 6 November, 2026_
+_Last updated: 1 December, 2026_
